@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meus Jogos</title>
+</head>
+<body>
+    <h1>Catálogo de Jogos</h1>
+    <ul>
+        {% for jogo in jogos %}
+            <li>{{ jogo.titulo }} - {{ jogo.genero }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
